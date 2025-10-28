@@ -97,7 +97,8 @@ export default async function Page(props: { params: Promise<{ channel: string }>
 					</div>
 					<div className="mt-10 text-center">
 						<CheckoutLink
-							checkoutId={checkoutId}
+							//checkoutId={checkoutId}
+							lines={checkout.lines}
 							disabled={!checkout.lines.length}
 							className="w-full sm:w-1/3"
 						/>
